@@ -2,13 +2,12 @@
 Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.pl`.
 
 ## Today
-- [ ] ECON 410: Assignment 9 — due 2026-11-27 (#econ410)
-- [ ] ECMT 461: read Carlos's comments on Homework #9 (2026-11-21) and on Exam 3 (graded 2026-11-25) — due 2026-11-27 (#ecmt461)
+- [ ] ANSC 107: Quiz #14 Poultry + Video Reviews Week 14 (Perusall flagged Week 14 incomplete 2026-11-26) — due 2026-11-29 (#ansc107)
+- [ ] ⚠️ ECMT 461: read Carlos's comments on Homework #9 (2026-11-21) and on Exam 3 (graded 2026-11-25) — due 2026-11-27 (#ecmt461)
 - [ ] ⚠️ PBSI 352: Peer Evaluation was due 2026-11-24 and has dropped off the Canvas feed. Check it was submitted; if not, ask about late submission — due 2026-11-24 (#pbsi352)
 
 ## This Week
-- [ ] ANSC 107: Quiz #14 Poultry + Video Reviews Week 14 (Perusall flagged Week 14 incomplete 2026-11-26) — due 2026-11-29 (#ansc107)
-- [ ] PBSI 352: Exam 4 Review Study Guide is posted (Canvas, Exam 4 module). Find the Exam 4 date and start studying — due 2026-11-30 (#pbsi352)
+- [ ] PBSI 352: Exam 4 Review Study Guide is posted (Canvas, Exam 4 module). Exam 4 assignment now created on Canvas, no due date yet. Find the Exam 4 date and start studying — due 2026-11-30 (#pbsi352)
 
 ## Later
 - [ ] GEOL 207: Mini-Assignment: Extinction — due 2026-11-30 (#geol207)
@@ -32,6 +31,7 @@ Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.p
 - [ ] KA (Epsilon Delta) LegFi statement shows **$1,317.00** outstanding on charges dated Aug 2026. Confirm whether it's paid or arranged (#money)
 
 ## Done
+- [x] ECON 410: Assignment 9 — graded 2026-11-26, submission posted — due 2026-11-27 — done 2026-11-28 (#econ410)
 - [x] GEOL 207: Mini Assignment: Mosasaurus in Jurassic World — due 2026-11-25 — done 2026-11-25 (#geol207)
 - [x] Advising with Omari Burton: moved to 2:00 PM Zoom on 2026-11-24 by email; Ralph confirmed he would join — due 2026-11-24 — done 2026-11-24 (#registration)
 - [x] Guitar (MUSC 253/353, Spring 2027): reply to Dr. Yerby to set up a meeting or Zoom. Your spot is pending his approval until you meet (email 2026-11-23, no reply sent yet) — due 2026-11-24 — done 2026-11-24 (#guitar)
