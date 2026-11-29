@@ -2,9 +2,6 @@
 Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.pl`.
 
 ## Today
-- [ ] ANSC 107: Quiz #14 Poultry + Video Reviews Week 14 (Perusall flagged Week 14 incomplete 2026-11-26) — due 2026-11-29 (#ansc107)
-- [ ] ⚠️ ECMT 461: read Carlos's comments on Homework #9 (2026-11-21) and on Exam 3 (graded 2026-11-25) — due 2026-11-27 (#ecmt461)
-- [ ] ⚠️ PBSI 352: Peer Evaluation was due 2026-11-24 and has dropped off the Canvas feed. Check it was submitted; if not, ask about late submission — due 2026-11-24 (#pbsi352)
 
 ## This Week
 - [ ] PBSI 352: Exam 4 Review Study Guide is posted (Canvas, Exam 4 module). Exam 4 assignment now created on Canvas, no due date yet. Find the Exam 4 date and start studying — due 2026-11-30 (#pbsi352)
@@ -31,6 +28,9 @@ Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.p
 - [ ] KA (Epsilon Delta) LegFi statement shows **$1,317.00** outstanding on charges dated Aug 2026. Confirm whether it's paid or arranged (#money)
 
 ## Done
+- [x] ANSC 107: Quiz #14 Poultry + Video Reviews Week 14 (Perusall flagged Week 14 incomplete 2026-11-26) — due 2026-11-29 — done 2026-11-29 (#ansc107)
+- [x] ECMT 461: read Carlos's comments on Homework #9 (2026-11-21) and on Exam 3 (graded 2026-11-25) — due 2026-11-27 — done 2026-11-29 (#ecmt461)
+- [x] PBSI 352: Peer Evaluation was due 2026-11-24 and has dropped off the Canvas feed. Check it was submitted; if not, ask about late submission — due 2026-11-24 — done 2026-11-29 (#pbsi352)
 - [x] ECON 410: Assignment 9 — graded 2026-11-26, submission posted — due 2026-11-27 — done 2026-11-28 (#econ410)
 - [x] GEOL 207: Mini Assignment: Mosasaurus in Jurassic World — due 2026-11-25 — done 2026-11-25 (#geol207)
 - [x] Advising with Omari Burton: moved to 2:00 PM Zoom on 2026-11-24 by email; Ralph confirmed he would join — due 2026-11-24 — done 2026-11-24 (#registration)
