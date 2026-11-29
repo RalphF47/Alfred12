@@ -63,9 +63,14 @@ easier, more efficient, and more organized. Address him as Ralph.
   and a `## Milestones` checklist. Keywords link related tasks from tasks.md.
 
 ## Routines
-- **Morning brief** (scheduled task `alfred-morning-brief`, weekdays ~7:30 AM CT):
-  syncs Canvas, sweeps Gmail, updates tasks/calendar, saves `briefs/YYYY-MM-DD.html`.
-  If Ralph opens a session after it ran, read today's brief instead of redoing the sweep.
+- **Morning brief** now runs in the CLOUD (routine "Alfred morning brief (cloud)",
+  https://claude.ai/code/routines/trig_01YQhQMsz94PnBVL2gHWYjQA, cron `30 13 * * 1-5` UTC =
+  7:30 AM CST; shift to `30 12` when DST starts in March). It syncs Canvas, sweeps Gmail,
+  updates tasks/calendar/inbox, and commits + pushes to `main`. The brief is its final message
+  (read it in the Claude app's Code tab). **Run `git pull` at the start of every local session**
+  so the Mac has its changes; commit and push local edits when done.
+  The old local scheduled task `alfred-morning-brief` is disabled (kept as a fallback).
+  `briefs/` is gitignored (email content stays local).
   The Mac wakes itself at 7:25 AM on weekdays for it (`pmset repeat wakeorpoweron MTWRF 07:25:00`,
   set 2026-11-24). The Claude app must still be running. Check with `pmset -g sched`.
 
