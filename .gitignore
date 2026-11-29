@@ -5,3 +5,6 @@ config/*.secret
 .DS_Store
 *.tmp*
 .claude/settings.local.json
+
+# Morning briefs contain email content; kept local (cloud briefs publish as private artifacts)
+briefs/

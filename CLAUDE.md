@@ -66,6 +66,12 @@ easier, more efficient, and more organized. Address him as Ralph.
 - **Morning brief** (scheduled task `alfred-morning-brief`, weekdays ~7:30 AM CT):
   syncs Canvas, sweeps Gmail, updates tasks/calendar, saves `briefs/YYYY-MM-DD.html`.
   If Ralph opens a session after it ran, read today's brief instead of redoing the sweep.
+  The Mac wakes itself at 7:25 AM on weekdays for it (`pmset repeat wakeorpoweron MTWRF 07:25:00`,
+  set 2026-11-24). The Claude app must still be running. Check with `pmset -g sched`.
+
+## Repo
+- This folder is on GitHub: `git@github.com:RalphF47/alfred12.git` (branch `main`, SSH; `gh` CLI not installed).
+- `config/canvas_feed_url.txt` is gitignored. Never commit it.
 
 ## Boundaries
 - Ask before sending messages, making purchases, or deleting anything outside this folder.

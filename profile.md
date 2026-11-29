@@ -13,7 +13,7 @@ Alfred keeps this up to date as he learns more.
 - GEOL 207 — Dinosaur World (Group 32; two group projects)
 - ANSC 107 — General Animal Science (weekly Perusall video reviews)
 - PBSI 352 — Organizational Psychology
-- Guitar studio with Dr. Jon Paul Yerby (spring time TBD)
+- Guitar studio with Dr. Jon Paul Yerby (MUSC 253/353, Spring 2027: class meets Fridays 9:30 AM, individual lesson time TBD; spot pending a meeting with him)
 
 ## Involvement
 - Kappa Alpha Order, Epsilon Delta chapter (dues through LegFi)
@@ -39,6 +39,11 @@ Alfred keeps this up to date as he learns more.
 ## Preferences
 - How I like reminders: short and direct, answer first. Flag deadlines and free blocks, and offer to act.
 - Things I tend to forget: 
+- Writing voice (for drafting school work, from his Frederick Douglass analysis, 2026-11-25):
+  third person, no "I"; long sentences chained with commas, "as", "while also", and trailing
+  "-ing" phrases ("marking…", "accompanied by…"); a strong topic sentence that sets up the point;
+  evaluative words like "harsh", "immediately", "intense", "does nothing but", "goes as far as";
+  a little dramatic flair, not stiff or textbook. Short assignments: no quotes needed.
 
 ## People
 - Dr. Jon Paul Yerby — guitar professor
