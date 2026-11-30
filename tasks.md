@@ -2,21 +2,22 @@
 Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.pl`.
 
 ## Today
+- [ ] PBSI 352: Exam 4 Review Study Guide is posted (Canvas, Exam 4 module). Exam 4 assignment now created on Canvas, no due date yet. Find the Exam 4 date and start studying — due 2026-11-30 (#pbsi352)
+- [ ] GEOL 207: Mini-Assignment: Extinction — due 2026-11-30 (#geol207)
+- [ ] ECMT 461: read Carlos's grade comment on Term Project Second Submission (graded 2026-11-20) before starting the Final — due 2026-11-30 (#ecmt461)
+- [ ] Look up final exam dates and times for ECMT 461, PBSI 352, GEOL 207 and ANSC 107 (Howdy or syllabus) and send them to Alfred — due 2026-11-30 (#school)
 
 ## This Week
-- [ ] PBSI 352: Exam 4 Review Study Guide is posted (Canvas, Exam 4 module). Exam 4 assignment now created on Canvas, no due date yet. Find the Exam 4 date and start studying — due 2026-11-30 (#pbsi352)
+- [ ] GEOL 207: Mini-Assignment: The Birds — due 2026-12-01 (#geol207)
+- [ ] PBSI 352: Peer Evaluation Form — extended to 2026-12-01 11:59 PM; must be submitted in Canvas (emailed copies do not count). Dr. says no class Dec 1 — due 2026-12-01 (#pbsi352)
 
 ## Later
-- [ ] GEOL 207: Mini-Assignment: Extinction — due 2026-11-30 (#geol207)
-- [ ] GEOL 207: Mini-Assignment: The Birds — due 2026-12-01 (#geol207)
 - [ ] ECON 410: Module 8 practice problems before review session — due 2026-12-03 (#econ410)
 - [ ] GEOL 207: **Team Video Report: Dinosaurs in the Media** — due 2026-12-03 (#geol207)
 - [ ] ANSC 107: Individual Assignment #7 + Quiz #15 Consumer Perceptions (+ Week 15 video reviews, extra credit) — due 2026-12-03 (#ansc107)
-- [ ] ECMT 461: read Carlos's grade comment on Term Project Second Submission (graded 2026-11-20) before starting the Final — due 2026-11-30 (#ecmt461)
 - [ ] ECON 410: Assignment 10 — due 2026-12-04 (#econ410)
 - [ ] ECMT 461: **Term Project Final** — due 2026-12-04 (#ecmt461)
 - [ ] GEOL 207: Group Evaluation & Reflection + Individual One-minute Video (+ Flight and Dinosaur Features extra credit) — due 2026-12-04 (#geol207)
-- [ ] Look up final exam dates and times for ECMT 461, PBSI 352, GEOL 207 and ANSC 107 (Howdy or syllabus) and send them to Alfred — due 2026-11-30 (#school)
 - [ ] Fill out Fall 2026 course evaluations — due 2026-12-06 (#school)
 - [ ] ECON 410: **Exam 3** (Ch. 10, 11, 12, 14) — 2026-12-07 12:30, HECC 209 (#econ410)
 - [ ] Spring registration: ACCT 209, ECMT 461 and ECON 410 sections are full; check alternatives if relevant. Open registration starts 2026-11-23 5:00 AM (#registration)
