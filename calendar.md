@@ -14,6 +14,7 @@ Canvas assignments come straight from `canvas.md` (auto-synced). Don't copy them
 
 ## December 2026
 - 2026-12-01 (Tue) — Redefined Friday: Tuesday runs a Friday schedule
+- 2026-12-03 (Thu) 11:10 — **PBSI 352 Exam 4** during regular class time (#pbsi352)
 - 2026-12-03 (Thu) — Last day of fall classes; ECON 410 Exam 3 review (#school)
 - 2026-12-04 (Fri) — Reading day, no classes (#school)
 - 2026-12-06 (Sun) — Course evaluations close (#school)

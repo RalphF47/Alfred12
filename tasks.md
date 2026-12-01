@@ -2,14 +2,15 @@
 Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.pl`.
 
 ## Today
-- [ ] PBSI 352: Exam 4 Review Study Guide is posted (Canvas, Exam 4 module). Exam 4 assignment now created on Canvas, no due date yet. Find the Exam 4 date and start studying — due 2026-11-30 (#pbsi352)
-- [ ] GEOL 207: Mini-Assignment: Extinction — due 2026-11-30 (#geol207)
-- [ ] ECMT 461: read Carlos's grade comment on Term Project Second Submission (graded 2026-11-20) before starting the Final — due 2026-11-30 (#ecmt461)
-- [ ] Look up final exam dates and times for ECMT 461, PBSI 352, GEOL 207 and ANSC 107 (Howdy or syllabus) and send them to Alfred — due 2026-11-30 (#school)
+- [ ] ⚠️ PBSI 352: **Exam 4 is Thu 2026-12-03 during class (11:10 AM)**. Study with the Exam 4 Review Study Guide (Canvas, Exam 4 module) — due 2026-12-03 (#pbsi352)
+- [ ] ⚠️ GEOL 207: Mini-Assignment: Extinction — due 2026-11-30 (#geol207)
+- [ ] ⚠️ ECMT 461: read Carlos's grade comment on Term Project Second Submission (graded 2026-11-20) before starting the Final — due 2026-11-30 (#ecmt461)
+- [ ] ⚠️ Look up final exam dates and times for ECMT 461, GEOL 207 and ANSC 107 (Howdy or syllabus) and send them to Alfred — due 2026-11-30 (#school)
+- [ ] GEOL 207: Mini-Assignment: The Birds — due 2026-12-01 (#geol207)
+- [ ] PBSI 352: Peer Evaluation Form — due tonight 11:59 PM; must be submitted in Canvas (emailed copies do not count). No class today — due 2026-12-01 (#pbsi352)
 
 ## This Week
-- [ ] GEOL 207: Mini-Assignment: The Birds — due 2026-12-01 (#geol207)
-- [ ] PBSI 352: Peer Evaluation Form — extended to 2026-12-01 11:59 PM; must be submitted in Canvas (emailed copies do not count). Dr. says no class Dec 1 — due 2026-12-01 (#pbsi352)
+- [ ] ECMT 461: optional Q&A office hours with Carlos, WCSS 260, 9:00–11:30 AM and 1:00–4:00 PM (final recitation replaced) — due 2026-12-01 (#ecmt461)
 
 ## Later
 - [ ] ECON 410: Module 8 practice problems before review session — due 2026-12-03 (#econ410)
