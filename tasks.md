@@ -2,24 +2,25 @@
 Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.pl`.
 
 ## Today
-- [ ] ECMT 461: optional term project Q&A, Prof. Schulman drop-in Zoom 9:00–10:00 and 11:30–12:30 (email 2026-12-01) — due 2026-12-02 (#ecmt461)
+- [ ] ⚠️ ECMT 461: optional term project Q&A, Prof. Schulman drop-in Zoom 9:00–10:00 and 11:30–12:30 (email 2026-12-01) — due 2026-12-02 (#ecmt461)
 - [ ] ⚠️ PBSI 352: **Exam 4 is Thu 2026-12-03 during class (11:10 AM)**. Study with the Exam 4 Review Study Guide (Canvas, Exam 4 module) — due 2026-12-03 (#pbsi352)
 - [ ] ⚠️ GEOL 207: Mini-Assignment: Extinction — due 2026-11-30 (#geol207)
 - [ ] ⚠️ ECMT 461: read Carlos's grade comment on Term Project Second Submission (graded 2026-11-20) before starting the Final — due 2026-11-30 (#ecmt461)
 - [ ] ⚠️ Look up final exam dates and times for ECMT 461, GEOL 207 and ANSC 107 (Howdy or syllabus) and send them to Alfred — due 2026-11-30 (#school)
 - [ ] ⚠️ GEOL 207: Mini-Assignment: The Birds (gone from Canvas feed; check it was submitted) — due 2026-12-01 (#geol207)
 - [ ] ⚠️ PBSI 352: Peer Evaluation Form (gone from Canvas feed; check it was submitted in Canvas, emailed copies do not count) — due 2026-12-01 (#pbsi352)
+- [ ] ECON 410: Module 8 practice problems before review session — due 2026-12-03 (#econ410)
+- [ ] GEOL 207: **Team Video Report: Dinosaurs in the Media** (Davis shared the "Scientific Review Script" Google Doc 2026-12-01; check it) — due 2026-12-03 (#geol207)
+- [ ] ANSC 107: Individual Assignment #7 + Quiz #15 Consumer Perceptions (+ Week 15 video reviews, extra credit) — due 2026-12-03 (#ansc107)
 
 ## This Week
 
 ## Later
-- [ ] ECON 410: Module 8 practice problems before review session — due 2026-12-03 (#econ410)
-- [ ] GEOL 207: **Team Video Report: Dinosaurs in the Media** — due 2026-12-03 (#geol207)
-- [ ] ANSC 107: Individual Assignment #7 + Quiz #15 Consumer Perceptions (+ Week 15 video reviews, extra credit) — due 2026-12-03 (#ansc107)
 - [ ] ECON 410: Assignment 10 — due 2026-12-04 (#econ410)
 - [ ] ECMT 461: **Term Project Final** — due 2026-12-04 (#ecmt461)
 - [ ] GEOL 207: Group Evaluation & Reflection + Individual One-minute Video (+ Flight and Dinosaur Features extra credit) — due 2026-12-04 (#geol207)
 - [ ] Fill out Fall 2026 course evaluations — due 2026-12-06 (#school)
+- [ ] KA Spring 2027 chapter dues $2,050 ($100 early-payment discount ends 2026-12-09; late fee after 2027-01-10). Pay via LegFi when ready — due 2026-12-09 (#money)
 - [ ] ECON 410: **Exam 3** (Ch. 10, 11, 12, 14) — 2026-12-07 12:30, HECC 209 (#econ410)
 - [ ] Spring registration: ACCT 209, ECMT 461 and ECON 410 sections are full; check alternatives if relevant. Open registration starts 2026-11-23 5:00 AM (#registration)
 - [ ] LSAT: confirm the June 2027 test date and registration deadline on LSAC, and set a weekly 7Sage study plan (#lsat)
