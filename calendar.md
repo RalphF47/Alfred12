@@ -20,3 +20,9 @@ Canvas assignments come straight from `canvas.md` (auto-synced). Don't copy them
 - 2026-12-06 (Sun) — Course evaluations close (#school)
 - 2026-12-07 (Mon) 12:30 — **ECON 410 Exam 3**, HECC 209, 75 min (#econ410)
 - 2026-12-07 (Mon) — Finals week runs Dec 7–10. Other final exam times TBD (#school)
+- 2026-12-07 (Mon) — ECON tutoring lab closes for finals; reopens in spring (#school)
+
+## January 2027
+- 2027-01-08 (Fri) — Spring 2027 tuition and fees visible in Howdy bill payment site (#money)
+- 2027-01-09 (Sat) — Financial aid disbursement and refunds begin (#money)
+- 2027-01-25 (Mon) 17:00 — Spring 2027 tuition and fees due (pay in full, or payment plan with $75 fee and first payment) (#money)
