@@ -12,7 +12,7 @@ Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.p
 - [ ] ⚠️ PBSI 352: Peer Evaluation Form (gone from Canvas feed; check it was submitted in Canvas, emailed copies do not count) — due 2026-12-01 (#pbsi352)
 - [ ] ⚠️ ECON 410: Module 8 practice problems before review session — due 2026-12-03 (#econ410)
 - [ ] ⚠️ GEOL 207: **Team Video Report: Dinosaurs in the Media** (Davis shared the "Scientific Review Script" Google Doc 2026-12-01; check it) — due 2026-12-03 (#geol207)
-- [ ] ⚠️ ANSC 107: Individual Assignment #7 + Quiz #15 Consumer Perceptions (+ Week 15 video reviews, extra credit) — due 2026-12-03 ; Perusall still showed Week 15 incomplete 2026-12-04) (#ansc107)
+- [ ] ⚠️ ANSC 107: Individual Assignment #7 + Quiz #15 Consumer Perceptions (+ Week 15 video reviews, extra credit) — due 2026-12-03 (Perusall still showed Week 15 incomplete 2026-12-04) (#ansc107)
 
 ## This Week
 
