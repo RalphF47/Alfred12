@@ -2,10 +2,9 @@
 Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.pl`.
 
 ## Today
-- [ ] ECON 410: Assignment 10 — due 2026-12-04 (#econ410)
+- [ ] ECON 410: **Exam 3** (Ch. 10, 11, 12, 14) — 2026-12-07 12:30, HECC 209 (#econ410)
+- [ ] ⚠️ Fill out Fall 2026 course evaluations — due 2026-12-06 (#school)
 - [ ] ECMT 461: **Term Project Final** — due 2026-12-04 (#ecmt461)
-- [ ] GEOL 207: Group Evaluation & Reflection + Individual One-minute Video (+ Flight and Dinosaur Features extra credit) — due 2026-12-04 (#geol207)
-- [ ] ⚠️ GEOL 207: Mini-Assignment: Extinction — due 2026-11-30 (#geol207)
 - [ ] ⚠️ ECMT 461: read Carlos's grade comment on Term Project Second Submission (graded 2026-11-20) before starting the Final — due 2026-11-30 (#ecmt461)
 - [ ] ⚠️ Look up final exam dates and times for ECMT 461, GEOL 207 and ANSC 107 (Howdy or syllabus) and send them to Alfred — due 2026-11-30 (#school)
 - [ ] ⚠️ GEOL 207: Mini-Assignment: The Birds (gone from Canvas feed; check it was submitted) — due 2026-12-01 (#geol207)
@@ -15,11 +14,9 @@ Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.p
 - [ ] ⚠️ ANSC 107: Individual Assignment #7 + Quiz #15 Consumer Perceptions (+ Week 15 video reviews, extra credit) — due 2026-12-03 (Perusall still showed Week 15 incomplete 2026-12-04) (#ansc107)
 
 ## This Week
+- [ ] KA Spring 2027 chapter dues $2,050 ($100 early-payment discount ends 2026-12-09; late fee after 2027-01-10). Pay via LegFi when ready — due 2026-12-09 (#money)
 
 ## Later
-- [ ] Fill out Fall 2026 course evaluations — due 2026-12-06 (#school)
-- [ ] KA Spring 2027 chapter dues $2,050 ($100 early-payment discount ends 2026-12-09; late fee after 2027-01-10). Pay via LegFi when ready — due 2026-12-09 (#money)
-- [ ] ECON 410: **Exam 3** (Ch. 10, 11, 12, 14) — 2026-12-07 12:30, HECC 209 (#econ410)
 - [ ] Spring registration: ACCT 209, ECMT 461 and ECON 410 sections are full; check alternatives if relevant. Open registration starts 2026-11-23 5:00 AM (#registration)
 - [ ] LSAT: confirm the June 2027 test date and registration deadline on LSAC, and set a weekly 7Sage study plan (#lsat)
 
@@ -29,6 +26,9 @@ Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.p
 - [ ] KA (Epsilon Delta) LegFi statement shows **$1,317.00** outstanding on charges dated Aug 2026. Confirm whether it's paid or arranged (#money)
 
 ## Done
+- [x] ECON 410: Assignment 10 — due 2026-12-04 (#econ410) — done 2026-12-07
+- [x] GEOL 207: Group Evaluation & Reflection + Individual One-minute Video (+ Flight and Dinosaur Features extra credit) — due 2026-12-04 (#geol207) — done 2026-12-07
+- [x] GEOL 207: Mini-Assignment: Extinction — due 2026-11-30 (#geol207) — done 2026-12-07
 - [x] ECMT 461: optional term project Q&A drop-in Zoom (passed) — due 2026-12-02 — done 2026-12-04 (#ecmt461)
 - [x] PBSI 352: Exam 4 (2026-12-03 11:10, passed) — due 2026-12-03 — done 2026-12-04 (#pbsi352)
 - [x] ANSC 107: Quiz #14 Poultry + Video Reviews Week 14 (Perusall flagged Week 14 incomplete 2026-11-26) — due 2026-11-29 — done 2026-11-29 (#ansc107)
