@@ -20,6 +20,7 @@ Canvas assignments come straight from `canvas.md` (auto-synced). Don't copy them
 - 2026-12-06 (Sun) — Course evaluations close (#school)
 - 2026-12-07 (Mon) 12:30 — **ECON 410 Exam 3**, HECC 209, 75 min (#econ410)
 - 2026-12-07 (Mon) — Finals week runs Dec 7–10. Other final exam times TBD (#school)
+- 2026-12-11 (Fri) 17:00 — Econ 3+2 Fastrack final application deadline (#school)
 - 2026-12-07 (Mon) — ECON tutoring lab closes for finals; reopens in spring (#school)
 
 ## January 2027

@@ -20,6 +20,8 @@ Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.p
 - [ ] Spring registration: ACCT 209, ECMT 461 and ECON 410 sections are full; check alternatives if relevant. Open registration starts 2026-11-23 5:00 AM (#registration)
 - [ ] LSAT: confirm the June 2027 test date and registration deadline on LSAC, and set a weekly 7Sage study plan (#lsat)
 
+- [ ] Complete the 2027-28 UWIDE scholarship application at uwide.tamu.edu (no submit button; needs green COMPLETE bar) — due 2027-02-01 (#money)
+
 ## Waiting On
 
 ## Money (flagged)
