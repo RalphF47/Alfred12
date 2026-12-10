@@ -8,7 +8,6 @@ Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.p
 - [ ] ECMT 461: **Term Project Final** — due 2026-12-04 (#ecmt461)
 - [ ] ⚠️ ECMT 461: read Carlos's grade comment on Term Project Second Submission (graded 2026-11-20) before starting the Final — due 2026-11-30 (#ecmt461)
 - [ ] ⚠️ Look up final exam dates and times for ECMT 461, GEOL 207 and ANSC 107 (Howdy or syllabus) and send them to Alfred — due 2026-11-30 (#school)
-- [ ] ⚠️ GEOL 207: Mini-Assignment: The Birds (gone from Canvas feed; check it was submitted) — due 2026-12-01 (#geol207)
 - [ ] ⚠️ ECON 410: Module 8 practice problems before review session — due 2026-12-03 (#econ410)
 - [ ] ⚠️ GEOL 207: **Team Video Report: Dinosaurs in the Media** (Davis shared the "Scientific Review Script" Google Doc 2026-12-01; check it) — due 2026-12-03 (#geol207)
 - [ ] ⚠️ ANSC 107: Individual Assignment #7 + Quiz #15 Consumer Perceptions (+ Week 15 video reviews, extra credit) — due 2026-12-03 (Perusall still showed Week 15 incomplete 2026-12-04) (#ansc107)
@@ -27,6 +26,7 @@ Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.p
 - [ ] KA (Epsilon Delta) LegFi statement shows **$1,317.00** outstanding on charges dated Aug 2026. Confirm whether it's paid or arranged (#money)
 
 ## Done
+- [x] GEOL 207: Mini-Assignment: The Birds (Canvas "Assignment Graded" email seen 2026-12-10) — due 2026-12-01 (#geol207) — done 2026-12-10
 - [x] PBSI 352: Peer Evaluation Form (Canvas "Submission Posted" email seen 2026-12-09) — due 2026-12-01 (#pbsi352) — done 2026-12-09
 - [x] ECON 410: Assignment 10 — due 2026-12-04 (#econ410) — done 2026-12-07
 - [x] GEOL 207: Group Evaluation & Reflection + Individual One-minute Video (+ Flight and Dinosaur Features extra credit) — due 2026-12-04 (#geol207) — done 2026-12-07
