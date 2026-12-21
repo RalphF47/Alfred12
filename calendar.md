@@ -26,4 +26,5 @@ Canvas assignments come straight from `canvas.md` (auto-synced). Don't copy them
 ## January 2027
 - 2027-01-08 (Fri) — Spring 2027 tuition and fees visible in Howdy bill payment site (#money)
 - 2027-01-09 (Sat) — Financial aid disbursement and refunds begin (#money)
+- 2027-01-15 (Fri) — FAFSA priority deadline (#money)
 - 2027-01-25 (Mon) 17:00 — Spring 2027 tuition and fees due (pay in full, or payment plan with $75 fee and first payment) (#money)

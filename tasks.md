@@ -2,7 +2,7 @@
 Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.pl`.
 
 ## Today
-- [ ] Read Carlos Delgado's new comment on ECMT 461 Term Project Final (Canvas, 2026-12-15) — due 2026-12-17 (#ecmt461)
+- [ ] ⚠️ Read Carlos Delgado's new comment on ECMT 461 Term Project Final (Canvas, 2026-12-15) — due 2026-12-17 (#ecmt461)
 - [ ] ⚠️ Econ 3+2 Fastrack application (worksheet + resume to paulav@tamu.edu), 5 PM today, only if applying; decide or drop — due 2026-12-11 (#school)
 - [ ] ⚠️ KA Spring 2027 chapter dues $2,050: $100 early-payment discount ends TODAY 2026-12-09; late fee after 2027-01-10. Pay via LegFi when ready — due 2026-12-09 (#money)
 - [ ] ⚠️ Fill out Fall 2026 course evaluations — due 2026-12-06 (#school)
@@ -13,6 +13,7 @@ Canvas due dates come from `canvas.md`. Re-sync with `perl scripts/canvas_sync.p
 ## This Week
 
 ## Later
+- [ ] FAFSA: submit by Jan 15 for priority consideration (TAMU Financial Aid email 2026-12-20; skip if already filed) — due 2027-01-15 (#money)
 - [ ] Spring registration: ACCT 209, ECMT 461 and ECON 410 sections are full; check alternatives if relevant. Open registration starts 2026-11-23 5:00 AM (#registration)
 - [ ] LSAT: confirm the June 2027 test date and registration deadline on LSAC, and set a weekly 7Sage study plan (#lsat)
 
